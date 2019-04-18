@@ -1,1 +1,1 @@
-[Latest Download](https://minecraft.curseforge.com/projects/teleportation-works/files/latest)
+**[Download Latest Version](https://minecraft.curseforge.com/projects/teleportation-works/files/latest)**
