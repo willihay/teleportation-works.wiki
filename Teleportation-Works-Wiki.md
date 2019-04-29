@@ -1,18 +1,18 @@
-![Welcome to the Teleportation Works Wiki](https://raw.githubusercontent.com/willihay/teleportation-works/master/assets/project/tpworks_banner.png)
+![Welcome to the Teleportation Works Wiki](https://raw.githubusercontent.com/willihay/teleportation-works/1.12/assets/project/tpworks_banner.png)
 
 > <strong><em>~~ Unlock the secrets of the Endermen! ~~</em></strong>
 
-<p>Teleportation Works is a mod that focuses on providing you, the weary traveler or hunter, with magical tools of teleportation. Craft <strong>Teleport Beacons</strong> and place them in your favorite locations in the world - in ANY dimension - so you or anyone else can teleport to them later using a <strong>Wand of Teleportation</strong> or even the area effect <strong>Splash Potion of Teleportation</strong>. Throw one of these potions at an entity, or shoot them with a&nbsp;<strong>Tipped&nbsp;Arrow of Teleportation</strong> from any bow, and instantly teleport the target to your active teleport destination. So many possible uses, and more to come!</p>
+<p>Teleportation Works is a mod that focuses on providing you, the weary traveler or hunter, with magical tools of teleportation. Craft <strong>Teleport Beacons</strong> and place them in your favorite locations in the world - in ANY dimension - so you or anyone else can teleport to them later using a <strong>Wand of Teleportation</strong> or even the area effect <strong>Splash Potion of Teleportation</strong>. Throw one of these potions at an entity, or shoot them with a <strong>Tipped Arrow of Teleportation</strong> from any bow, and instantly teleport the target to your active teleport destination. So many possible uses, and more to come!</p>
 
 <strong>General Usage</strong>
-<p>When you right-click a newly placed beacon with your wand, it will activate (for you) and be added to <em>your</em> network of teleport destinations.&nbsp;Using this same process, you can also activate beacons that other players have placed. Subsequent clicks on a beacon will toggle their inclusion in your network. Your Overworld spawn bed is also added to your teleportation network automatically.</p>
+<p>When you right-click a newly placed beacon with your wand, it will activate (for you) and be added to <em>your</em> network of teleport destinations. Using this same process, you can also activate beacons that other players have placed. Subsequent clicks on a beacon will toggle their inclusion in your network. Your Overworld spawn bed is also added to your teleportation network automatically.</p>
 
-<p>This collection of teleport destinations is stored separately for each player, therefore a&nbsp;beacon that is active for you is not necessarily active for anyone else. At any time, there is always one destination that is considered your&nbsp;<em>active</em> <em>destination</em>. Right-click in the air with the wand to display your current active destination. If that beacon or spawn bed cannot be found in the world, its name will appear grey instead of green. Shift-click (sneak) with the wand to cycle to the next destination in your network and make that one the active destination.</p>
+<p>This collection of teleport destinations is stored separately for each player, therefore a beacon that is active for you is not necessarily active for anyone else. At any time, there is always one destination that is considered your <em>active</em> <em>destination</em>. Right-click in the air with the wand to display your current active destination. If that beacon or spawn bed cannot be found in the world, its name will appear grey instead of green. Shift-click (sneak) with the wand to cycle to the next destination in your network and make that one the active destination.</p>
 
 <p>When you're ready to teleport to your active destination, with your wand equipped in either hand, hold down the "use button" to start charging it - same as you would to shoot an arrow from a bow. Once the wand is fully charged you will immediately teleport. If you try to teleport to a beacon that is no longer placed in the world (e.g. it is in a player's inventory, in a chest, it was destroyed), it will be removed from your network.</p>
 
 <p><strong>Crafting</strong></p>
-<img src="https://raw.githubusercontent.com/willihay/teleportation-works/master/assets/project/tpworks_recipes.png" alt="Recipe Table" width="600" height="836">
+<img src="https://raw.githubusercontent.com/willihay/teleportation-works/1.12/assets/project/tpworks_recipes.png" alt="Recipe Table" width="600" height="836">
 
 <p>&nbsp;</p>
 <p><strong>Special Usage</strong></p>
@@ -37,7 +37,7 @@
 <li><strong>/td delete #</strong> - deletes a teleport beacon from your network</li>
 <li><strong>/td delete all</strong> or <strong>/td delete *</strong> - deletes ALL teleport destinations from your network EXCEPT for your Overworld spawn bed</li>
 <li><strong>/td next [#]</strong> - changes active teleport destination to the next one in your list [or advances by # destinations]</li>
-<li><strong>/td prev [#]</strong> -&nbsp;changes active teleport destination to the previous one in your list [or backs up by # destinations]</li>
+<li><strong>/td prev [#]</strong> - changes active teleport destination to the previous one in your list [or backs up by # destinations]</li>
 <li><strong>/td #</strong> - changes active teleport destination to the number specified (as listed using /td list)</li>
 </ul>
 <p>&nbsp;</p>
