@@ -11,6 +11,8 @@
 
 <p>When you're ready to teleport to your active destination, with your wand equipped in either hand, hold down the "use button" to start charging it - same as you would to shoot an arrow from a bow. Once the wand is fully charged you will immediately teleport. If you try to teleport to a beacon that is no longer placed in the world (e.g. it is in a player's inventory, in a chest, it was destroyed), it will be removed from your network.</p>
 
+<p>Note that teleporting uses up some of the durability of the wand! You might want to enchant it with Unbreaking and Mending to make it last longer before it needs to be repaired.</p>
+
 <p><strong>Crafting</strong></p>
 <img src="https://raw.githubusercontent.com/willihay/teleportation-works/1.12/assets/project/tpworks_recipes.png" alt="Recipe Table" width="600" height="836">
 
