@@ -2,7 +2,7 @@
 
 > <strong><em>~~ Unlock the secrets of the Endermen! ~~</em></strong>
 
-<p>Teleportation Works is a mod that focuses on providing you, the weary traveler or hunter, with magical tools of teleportation. Craft <strong>Teleport Beacons</strong> and place them in your favorite locations in the world - in ANY dimension - so you or anyone else can teleport to them later using a <strong>Wand of Teleportation</strong> or even the area effect <strong>Splash Potion of Teleportation</strong>. Throw one of these potions at an entity, or shoot them with a <strong>Tipped Arrow of Teleportation</strong> from any bow, and instantly teleport the target to your active teleport destination. So many possible uses, and more to come!</p>
+<p>Teleportation Works is a mod that focuses on providing you, the weary traveler or hunter, with magical tools of teleportation. Craft <strong>Teleport Beacons</strong> and place them in your favorite locations in the world - in ANY dimension - so you or anyone else can teleport to them later using a <strong>Wand of Teleportation</strong> or even the area effect <strong>Splash Potion of Teleportation</strong>. Throw one of these potions at an entity, or shoot them with a <strong>Tipped Arrow of Teleportation</strong> from any bow, and instantly teleport the target to your active teleport destination. Lay down a <strong>Teleport Rail</strong> and instantly teleport a minecart and its passenger to any other Teleport Rail. Place a <strong>Teleport Cube</strong> and load up its inventory with empty minecarts or boats and watch players automatically ride them as they teleport in. So many possible uses, and more to come!</p>
 
 <p><strong><em>New in 2.2:</em></strong>
 <ul>
@@ -16,16 +16,6 @@
 <ul>
 <li>All teleportation blocks must be powered by redstone in order to teleport entities to saved destinations (configureable in mod options)</li>
 <li>Teleport rails have a new recipe (see table below)</li> 
-</ul></p>
-
-<p><strong><em>New in 2.0:</em></strong>
-<ul>
-<li>new <strong>Teleport Rails</strong> automatically teleport any minecart and its riders to another Teleport Rail of your choice</li>
-<li>new <strong>Bow of Teleportation</strong> stores a teleport destination separate from your Wand</li>
-<li>new <strong>Splash Potion of Teleportation II</strong> with extended range of effect</li>
-<li>Teleport Beacons can now be set to teleport you or any entity to a saved destination, as soon as you step on them</li>
-<li>18 new mod configuration options</li>
-<li>6 new mod console commands</li>
 </ul></p>
 
 <strong>General Usage</strong>
@@ -57,10 +47,9 @@
 <li>When you throw a <strong>Splash Potion of Teleportation</strong>, entities within the splash range that were riding other entities will still be riding them when the teleportation has completed, i.e. both entities will be teleported with their riding status preserved.</li>
 <li>When you teleport using your <strong>Wand of Teleportation</strong>, you will still be a passenger of any entity that you were riding before the teleportation began.</li>
 <li>When a <strong>Tipped Arrow of Teleportation</strong> hits an entity that is riding another entity, only the living entity that was hit will be teleported. Non-living entities and entities that were not hit by the arrow are not teleported.</li>
-</ul>There are many settings you can change in Mod Options to alter these teleportation rules.
-</p>
+</ul>There are many settings you can change in Mod Options to alter these teleportation rules.</p>
 
-<p><em>Renaming Beacons, Cubes, and Rails in an Anvil</em></p>
+<em>Renaming Beacons, Cubes, and Rails in an Anvil</em>
 <p>Teleport blocks are assigned a random name (letter + two digits) when they are first placed. You may find it useful to rename them using an anvil. These blocks can be picked up, renamed, and set down again at any time. If they were in your destination network before you renamed them, they will still work once you've set them back down. You do not need to re-add them to your network. The name will be updated automatically for other players, too, once those players attempt to list it, use it, or switch to it.</p>
 <p>&nbsp;</p>
 
